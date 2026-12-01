@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #111111;
+  color: #f4f0e8;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 8%;
+  border-bottom: 1px solid #333;
+}
+
+nav h2 {
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 75vh;
+  padding: 130px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 8vw, 100px);
+  line-height: 1.08;
+  margin: 25px 0;
+}
+
+.hero p, section p {
+  color: #aaa;
+}
+
+.btn {
+  margin-top: 30px;
+  padding: 13px 24px;
+  border: 1px solid #c9b99b;
+  color: #e8d9bd;
+  text-decoration: none;
+}
+
+section {
+  padding: 90px 10%;
+  border-top: 1px solid #333;
+}
+
+section h2 {
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.eyebrow {
+  color: #c9b99b !important;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+article {
+  padding: 25px;
+  border: 1px solid #333;
+  margin-top: 18px;
+}
+
+article h3 {
+  margin: 8px 0;
+}
+
+#documents a {
+  color: #e8d9bd;
+}
+
+footer {
+  padding: 35px 10%;
+  color: #888;
+  border-top: 1px solid #333;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 11px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+}
